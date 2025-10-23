@@ -4,7 +4,7 @@
     {
         Task AddAsync(T entity);
         Task<IEnumerable<T>> GetAllAsync();
-        Task<T> GetByIdAsync(int id);
+        Task<T?> GetByIdAsync(int id);
         void Update(T entity);
         void Delete(T entity);
         Task SaveChangesAsync();

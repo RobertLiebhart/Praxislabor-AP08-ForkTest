@@ -7,8 +7,6 @@ namespace StempelAppWebApi.Controllers
     [Route("api/[controller]")]
     public class AssignmentController : ControllerBase
     {
-        private readonly ILogger<AssignmentController> _logger;
-
         [HttpGet]
         public IEnumerable<Assignment> Get()
         {
@@ -67,7 +65,7 @@ namespace StempelAppWebApi.Controllers
         }
 
         [HttpPost]
-        public async Task<ActionResult<Assignment>> Add(/*AssignmentDoneRequest request*/)
+        public ActionResult<Assignment> Add(/*AssignmentDoneRequest request*/)
         {
             // validate request
             // map to query

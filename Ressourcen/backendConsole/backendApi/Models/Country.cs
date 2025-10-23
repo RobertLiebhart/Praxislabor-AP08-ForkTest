@@ -2,7 +2,7 @@
 {
     public partial class Country : BaseEntity
     {
-        public string CountryCode { get; set; }
-        public string CountryName { get; set; }
+        public required string CountryCode { get; set; }
+        public required string CountryName { get; set; }
     }
 }
